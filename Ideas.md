@@ -5,6 +5,7 @@ Curtains to block light from sun ( has boolean isDown global variable representi
 if isDown == true:
 - lowers temperature
 - lowers lightlevel
+
 if isDown == false:
 - raises temperature
 - raises lightlevel
