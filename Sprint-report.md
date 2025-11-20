@@ -44,8 +44,23 @@ Frida Eriksen was in charge of testing the underlying simulation.
 
 ## Sprint retrospective
 ### What went well
+-Pair programming was actively used and worked well
+
+-People generally worked well together
+
+-Everyone contributed their fair share
+
+-Task were divided generally equally, with everyone usually having something to do
+
+-Communication was done well
+
+-Everyone has showed up at meetings and designated work hours
 
 ### What could have been done better
+-We could have started working on the project earlier
+
+-Could have done more sprint cycles
+
 -While issues were used during the planning stages, they were neglected during the sprint itself.
 
 -The issues themselves could have been better written.
