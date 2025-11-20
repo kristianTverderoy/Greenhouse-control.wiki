@@ -43,6 +43,8 @@ charge of creating the actuators.
 Frida Eriksen was in charge of testing the underlying simulation.
 
 ## Sprint retrospective
+The sprint retrospective was performed at November 19. 2025.
+
 ### What went well
 -Pair programming was actively used and worked well
 
