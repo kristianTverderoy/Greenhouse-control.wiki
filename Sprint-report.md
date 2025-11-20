@@ -10,6 +10,14 @@ sprint was created and assigned. Issues in GitHub were actively used during the 
 ## Issues
 [Link to issues in GitHub](https://github.com/kristianTverderoy/Greenhouse-control/issues)
 
+### Assigned to JogeirNTNU
+
+### Assigned to kristianTverderoy (guraf1)
+
+### Assigned to haakmae
+
+### Assigned to fridser
+
 
 ## Sprint
 The only sprint during the project lasted from November 9. 2025 to 19. November. 2025.
