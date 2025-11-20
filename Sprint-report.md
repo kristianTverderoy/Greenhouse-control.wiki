@@ -7,10 +7,13 @@ The planning stage of the sprint lasted from October 20. 2025 to November 9. 202
 During this planning session the architechture of the project was discussed and issues to be done during the 
 sprint was created and assigned. Issues in GitHub were actively used during the planning stage.
 
+## Issues
+Link to issues in GitHub
+
 ## Sprint
 The only sprint during the project lasted from November 9. 2025 to 19. November. 2025.
 
-## Work distribution during sprint
+### Work distribution during sprint
 In this description of the work distribution, the people in charge of the different parts of the project and the major contributers are mentioned, but most members contributed to all parts of the project.
 
 The whole group contributed to the creation of the TCPServer and the server programming on it through mobbing, with the work being done
