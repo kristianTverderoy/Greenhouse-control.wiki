@@ -3,11 +3,12 @@ Agile were using during the work process of creating this project. It
 consisted of one sprint, with sprint planning, the sprint itself and a retrospectve.
 
 ## Sprint planning
-The planning stage of the sprint lasted from 
-Issues were actively used during planning.
+The planning stage of the sprint lasted from October 20. 2025 to November 9. 2025.
+During this planning session the architechture of the project was discussed and issues to be done during the 
+sprint was created and assigned. Issues in GitHub were actively used during the planning stage.
 
 ## Sprint
-The only sprint during the project lasted from 
+The only sprint during the project lasted from November 9. 2025 to 19. November. 2025.
 
 ## Work distribution during sprint
 In this description of the work distribution, the people in charge of the different parts of the project and the major contributers are mentioned, but most members contributed to all parts of the project.
@@ -42,3 +43,11 @@ charge of creating the actuators.
 Frida Eriksen was in charge of testing the underlying simulation.
 
 ## Sprint retrospective
+### What went well
+
+### What could have been done better
+-While issues were used during the planning stages, they were neglected during the sprint itself.
+-The issues themselves could have been better written.
+-While the communication was generally good during the sprint,
+there was a misunderstanding of what the project requirements were, which should 
+have been cleared up with the teacher during the planning stages.
