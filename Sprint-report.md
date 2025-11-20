@@ -47,7 +47,9 @@ Frida Eriksen was in charge of testing the underlying simulation.
 
 ### What could have been done better
 -While issues were used during the planning stages, they were neglected during the sprint itself.
+
 -The issues themselves could have been better written.
+
 -While the communication was generally good during the sprint,
 there was a misunderstanding of what the project requirements were, which should 
 have been cleared up with the teacher during the planning stages.
